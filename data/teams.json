@@ -1,0 +1,35 @@
+{
+  "servidores": {
+    "1486832587715645650": {
+      "idioma": "es",
+      "equipos": [
+        {
+          "nombre": "Barcelona",
+          "jugadores": [],
+          "dt": "1165906450070114377",
+          "subdt": null
+        },
+        {
+          "nombre": "Nuevo Equipo",
+          "jugadores": [],
+          "dt": null,
+          "gm": null,
+          "hc": null,
+          "role": null,
+          "logo": null
+        },
+        {
+          "nombre": "Nuevo Equipo",
+          "jugadores": [],
+          "dt": null,
+          "gm": null,
+          "hc": null,
+          "role": null,
+          "logo": null
+        }
+      ],
+      "ofertas": [],
+      "release": true
+    }
+  }
+}
